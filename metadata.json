@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Acessos de Terceiros – Hospital Vida Nova",
+  "description": "Protótipo acadêmico de governança de identidades e acessos de terceiros (IAM/IGA) com MFA TOTP, aprovação em etapas, JIT, recertificação e auditoria SHA-256 encadeada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
